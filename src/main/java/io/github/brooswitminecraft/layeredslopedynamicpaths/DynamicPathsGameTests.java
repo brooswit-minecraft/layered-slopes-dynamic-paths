@@ -23,7 +23,7 @@ import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
 
 /**
  * MINECRAFT-512 acceptance evidence: real runtime proof, through a real NeoForge server with
- * this mod plus its Layered Slopes dependency actually loaded, that {@link LayerErosion} erodes
+ * this mod plus its Layered Blocks dependency actually loaded, that {@link LayerErosion} erodes
  * full/layered blocks correctly. Exercises the pure decision API directly (same precedent
  * {@code smooth-slopes}' own {@code CoinstalledGameTests} established for exercising a sibling
  * extraction's helpers directly) rather than simulating real mob physics, since the probability
@@ -266,7 +266,7 @@ public final class DynamicPathsGameTests {
     /**
      * Regression for a fallback GitHub review finding on PR #1 (head a015167): {@link
      * LayerErosion} mutations had no protection veto at all, letting mobs/players erode claimed
-     * blocks. Mirrors the sibling Layered Slopes Flowing Fluids extraction's own equivalent test
+     * blocks. Mirrors the sibling Layered Blocks Flowing Fluids Immersion extraction's own equivalent test
      * (MINECRAFT-513): register a listener that cancels the real {@code BlockEvent.BreakEvent}
      * {@link Protection} posts, then assert the erosion call reports PROTECTED and the block is
      * actually unchanged.
